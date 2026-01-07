@@ -9,7 +9,7 @@ const TrezorLogo = () => {
             strokeMiterlimit="2"
             clipRule="evenodd"
             viewBox="0 0 185 39"
-            className="w-48 h-auto"
+            className="w-72 h-auto"
             fill="#404040"
         >
             <g fillRule="nonzero">

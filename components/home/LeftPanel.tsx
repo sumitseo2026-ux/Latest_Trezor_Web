@@ -2,9 +2,9 @@ import TrezorLogo from "../TrezorLogo";
 
 const LeftPanel = () => {
     return (
-        <div className="w-full lg:w-2/5 h-auto lg:h-screen flex flex-col items-center justify-center bg-white p-8 text-center">
+        <div className="w-full h-full lg:h-screen flex  lg:flex-col space-x-8 items-start space-y-16 lg:ps-[18%] justify-center bg-white p-8 text-center">
             <TrezorLogo />
-            <h1 className="text-5xl font-bold text-gray-800 mt-8">Welcome!</h1>
+            <h1 className="text-6xl font-bold text-gray-800">Welcome!</h1>
         </div>
     );
 };
